@@ -3,10 +3,10 @@
 A College DBMS + Operating Systems Project — **Graphic Era Hill University**  
 **Team Name:** GHOST  
 **Team Members:**
-- **Rohit Negi** (Team Leader) — Student ID: 24011999 (`rn2919544@gmail.com`)
-- **Sumit Singh Mahar** (DBMS Developer) — Student ID: 240111491 (`sumitsinghmahar123@gmail.com`)
-- **Mohd Faiz** (OS & Recovery Developer) — Student ID: 240111916 (`faizmohd0220@gmail.com`)
-- **Priyanka Bartwal** (Banking Operations Developer) — Student ID: 240121452 (`bartwal190606@gmail.com`)
+- **Rohit Negi** (Team Leader)
+- **Sumit Singh Mahar** (DBMS Developer)
+- **Mohd Faiz** (OS & Recovery Develope
+- **Priyanka Bartwal** (Banking Operations Developer)
 
 ---
 
